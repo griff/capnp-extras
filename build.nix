@@ -43,6 +43,7 @@ let
     ];
   };
   cargoArtifacts = craneLib.buildDepsOnly commonArgs;
+  cargoNightlyArtifacts = craneLibNightly.buildDepsOnly commonArgs;
   cargoDocsRs =
     {
       packages ? [ ],
@@ -148,9 +149,10 @@ in
   rustdoc = cargoDocsRs (
     commonArgs
     // {
-      inherit cargoArtifacts;
+      cargoArtifacts = cargoNightlyArtifacts;
       packages = [
         "capnp-convert"
+        "capnp-json"
         "capnp-rpc-tokio"
       ];
     }

@@ -1,0 +1,28 @@
+[package]
+name = "capnp-json"
+version = "0.1.0"
+edition = "2024"
+build = "build.rs"
+
+[features]
+default = ["serde"]
+serde = ["dep:serde", "dep:serde_json", "dep:capnp-convert"]
+
+[dependencies]
+capnp-convert = { workspace = true, optional = true }
+itoa.workspace = true
+serde = { workspace = true, optional = true }
+serde_json = { workspace = true, optional = true }
+capnp.workspace = true
+zmij.workspace = true
+
+[dev-dependencies]
+pretty_assertions.workspace = true
+rstest.workspace = true
+
+[build-dependencies]
+capnpc.workspace = true
+
+[package.metadata.docs.rs]
+all-features = true
+rustdoc-args = ["--cfg", "docsrs"]
