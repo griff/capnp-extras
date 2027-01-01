@@ -2,7 +2,7 @@
 // DO NOT EDIT.
 // source: ip.capnp
 // capnp binary version: 1.5.0
-// capnpc crate version: 0.27.0
+// capnpc crate version: 0.28.3
 
 pub mod ip_address {
     #[derive(Copy, Clone)]
@@ -92,10 +92,7 @@ pub mod ip_address {
 
     impl<'a> ::capnp::traits::Imbue<'a> for Reader<'a> {
         fn imbue(&mut self, cap_table: &'a ::capnp::private::layout::CapTable) {
-            self.reader
-                .imbue(::capnp::private::layout::CapTableReader::from_ref(
-                    cap_table,
-                ))
+            self.reader.imbue(cap_table)
         }
     }
 
@@ -152,10 +149,7 @@ pub mod ip_address {
 
     impl<'a> ::capnp::traits::ImbueMut<'a> for Builder<'a> {
         fn imbue_mut(&mut self, cap_table: &'a mut ::capnp::private::layout::CapTable) {
-            self.builder
-                .imbue(::capnp::private::layout::CapTableBuilder::from_ref(
-                    cap_table,
-                ))
+            self.builder.imbue(cap_table)
         }
     }
 

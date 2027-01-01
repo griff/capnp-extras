@@ -11,10 +11,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v0.24.0",
-      "revision": "32daa78aa882b7a43c508d1d5a5ad18a7968d731",
-      "url": "https://api.github.com/repos/ipetkov/crane/tarball/refs/tags/v0.24.0",
-      "hash": "sha256-lWhBbBvC05/xwivKBBiM2YNizpmgqCgyOIzomvRuwxs="
+      "version": "v0.25.0",
+      "revision": "77309933357f998f7f0d73419b1517949b8dbe9f",
+      "url": "https://api.github.com/repos/ipetkov/crane/tarball/refs/tags/v0.25.0",
+      "hash": "sha256-r7jU7z5o2wDXeO22PmBfFRp/z1HHUij20sVSKat+RNI="
     },
     "nixpkgs": {
       "type": "Git",
@@ -25,9 +25,9 @@
       },
       "branch": "nixpkgs-unstable",
       "submodules": false,
-      "revision": "e21fec321d73511849707a7585e4ea155ee4bf40",
-      "url": "https://github.com/NixOS/nixpkgs/archive/e21fec321d73511849707a7585e4ea155ee4bf40.tar.gz",
-      "hash": "sha256-ySrWnmZB5UsZTYGHHnBjllT05O5iFjElCRS+mabtfP0="
+      "revision": "2996381a2e5e795cb45c4fa0d24255d4684a71f1",
+      "url": "https://github.com/NixOS/nixpkgs/archive/2996381a2e5e795cb45c4fa0d24255d4684a71f1.tar.gz",
+      "hash": "sha256-xQAWkXG5n1Reh5VymMyQsbUHhemRqeKTVYo7jw7jr1o="
     },
     "rust-overlay": {
       "type": "Git",
@@ -38,9 +38,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "6b05b928a40211beecaaa294e6f719aa2145a2a8",
-      "url": "https://github.com/oxalica/rust-overlay/archive/6b05b928a40211beecaaa294e6f719aa2145a2a8.tar.gz",
-      "hash": "sha256-XWidHsxcg0iQuGea4URxcPV3rY+dB595L3Xs2xFrsPo="
+      "revision": "a1f0647af3cee99ebb5588c72b326ec46437bd9f",
+      "url": "https://github.com/oxalica/rust-overlay/archive/a1f0647af3cee99ebb5588c72b326ec46437bd9f.tar.gz",
+      "hash": "sha256-sT3h7y+LNJZb9RojEr6/eHUKUxtVo3RShpQ3IQosz60="
     }
   },
   "version": 7

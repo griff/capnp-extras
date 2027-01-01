@@ -6,10 +6,9 @@ build = "build.rs"
 
 [features]
 default = ["serde"]
-serde = ["dep:serde", "dep:serde_json", "dep:capnp-convert"]
+serde = ["dep:serde", "dep:serde_json"]
 
 [dependencies]
-capnp-convert = { workspace = true, optional = true }
 itoa.workspace = true
 serde = { workspace = true, optional = true }
 serde_json = { workspace = true, optional = true }

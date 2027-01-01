@@ -28,7 +28,6 @@ let
     filter = pkgs.lib.cleanSourceFilter;
   };
 
-  craneSrc = craneLib.cleanCargoSource src;
   commonArgs = {
     src = src;
     strictDeps = true;
@@ -52,7 +51,7 @@ let
       ...
     }@origArgs:
     let
-      args = builtins.removeAttrs origArgs [
+      args = removeAttrs origArgs [
         "packages"
         "cargoDocsRsExtraArgs"
         "cargoExtraArgs"
@@ -105,7 +104,7 @@ let
     filter =
       path: type:
       let
-        base = builtins.baseNameOf path;
+        base = baseNameOf path;
       in
       type == "directory" || base == "Cargo.toml" || base == "Cargo.lock" || base == "build.rs";
   };
